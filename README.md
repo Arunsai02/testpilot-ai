@@ -1,4 +1,5 @@
 # TestPilot AI — Autonomous QA + API Testing Agent
+**Live Demo:** https://testpilot-ai-nine.vercel.app - demo login: demo@testpilot.test / Password123. Note: backend is on Render free tier, first request may take ~50s to wake.
 
 Give TestPilot a website URL and/or an OpenAPI spec. The agent **explores**
 the app, **generates** UI + API test cases, you **approve** them, it **runs**
