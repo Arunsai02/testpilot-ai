@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen bg-[#07111f] text-slate-100 antialiased;
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(99, 102, 241, 0.12), transparent 28rem),
+    radial-gradient(circle at 92% 8%, rgba(14, 165, 233, 0.08), transparent 24rem);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
+}
+
+.card {
+  @apply rounded-2xl border border-white/[0.07] bg-[#0d1929]/90 p-5 shadow-[0_16px_40px_rgba(2,8,23,0.18)];
+  backdrop-filter: blur(12px);
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-700/80 bg-[#111e30] px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 outline-none transition;
+}
+
+.input:focus {
+  @apply border-indigo-400 ring-2 ring-indigo-500/15;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-500 px-4 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(99,102,241,0.18)] transition duration-200;
+}
+
+.btn:hover {
+  @apply -translate-y-px bg-indigo-400 shadow-[0_10px_28px_rgba(99,102,241,0.24)];
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/80 bg-[#111d2e] px-3.5 py-2.5 text-sm font-medium text-slate-200 transition duration-200;
+}
+
+.btn-ghost:hover {
+  @apply border-slate-600 bg-[#17253a] text-white;
+}
+
+.btn, .btn-ghost {
+  @apply disabled:cursor-not-allowed disabled:opacity-45 disabled:translate-y-0;
+}
+
+.badge {
+  @apply inline-flex whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold;
+}
+
+.brand-mark {
+  @apply flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-400/30 bg-indigo-500/15 text-lg font-black text-indigo-300 shadow-[0_8px_30px_rgba(99,102,241,0.12)];
+}
+
+.metric-card {
+  @apply rounded-xl border border-white/[0.06] bg-slate-900/50 px-4 py-3;
+}
+
+.project-button {
+  @apply relative w-full overflow-hidden rounded-xl border px-3.5 py-3 text-left text-sm transition;
+}
+
+.project-button-active {
+  @apply border-indigo-400/40 bg-indigo-500/10 shadow-[inset_3px_0_0_#818cf8];
+}
+
+.project-button-inactive {
+  @apply border-transparent bg-slate-800/45 text-slate-200 hover:border-slate-700 hover:bg-slate-800;
+}
+
+.section-title {
+  @apply text-sm font-bold tracking-wide text-slate-100;
+}
+
+table th {
+  @apply pb-2 text-xs font-semibold uppercase tracking-wider;
+}
+
+table td {
+  @apply py-2;
+}
