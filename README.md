@@ -147,8 +147,8 @@ backend first so it can serve `/sample-app`).
 Next.js + TypeScript + Tailwind · FastAPI · Playwright (Python) · httpx ·
 SQLAlchemy (SQLite default, PostgreSQL via `DATABASE_URL`) · JWT auth ·
 Pillow visual diffing · official MCP Python SDK · optional Gemini/OpenAI ·
-Docker (backend) · GitHub Actions CI. Deployment prep: `render.yaml` +
-`DEPLOYMENT.md` (Neon → Render → Vercel checklist; not deployed).
+Docker (backend) · GitHub Actions CI. Deployed on Vercel (frontend) +
+Render (backend) + Neon (database), mock mode on free tiers.
 
 ## Safety rules
 
